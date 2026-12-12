@@ -1,7 +1,6 @@
 \setcounter{chapter}{-2}
 \chapter{Terminology} \label{chap:term}
 %Sequence of term definition according to  order of usage in \autoref{chap:strbas}:
-\vspace{0.5em plus 0.3em minus 0.1em}
 \begin{center}
 \begin{tabular}{m{5cm} m{10cm}}
     \bt{Renamed term} & \bt{Original term / Description} \\\hline
@@ -29,8 +28,7 @@
     Tense submatrix ($\vm{S}$) & The matrix whose cells are CV forms, columns are multiplicities, and rows are conversation natures (person). The $2^{nd}$ person has a $3^{rd}$ dimension for politeness based forms\\\hline
     Politeness grade & The degree of politeness. $0$ is the most informal and $\mathbb{H}$ the most formal\\\hline
 \end{tabular}
-\vfill
-\vspace{0.5em plus 0.3em minus 0.1em}
+\newpage
 \begin{tabular}{m{5cm} m{10cm}}
     \bt{Renamed term} & \bt{Original term / Description} \\\hline
     Base cell ($\vm{T}(n_1,n_2)$) & The cell in $\vm{T}$, which has no DC and whose CV is closest to its verb infinitive\\\hline
@@ -44,12 +42,12 @@
     Direct/Indirect argument for  relationals (dRA/ndRA) & The subclause that stands with the relational is the dRA, while the other one the ndRA\\\hline
     Relational ($\mathcal{R}_\boxdot$) & Relational conjunction:   Conditional marker that creates a layered hierarchy\\\hline
     Additional ($\mathcal{A}_\boxdot$) & Additional conjunction: Grouping marker that creates a flat hierarchy. Arguments for single and coupled conjunctions: $\mathbb{S}, \mathbb{O}$\\\hline
-    Interrogative words (IW)& Words that declare the beginning of a question expecting an elaborate answer\\\hline
+    Interrogative words (IW) & Words that declare the beginning of a question expecting an elaborate answer\\\hline
     Describer subclause & Relative clause: Additional description for a noun \\\hline
     Hook word ($\vm{Q}$) & Relative pronoun: The pronoun that starts any describer subclause\\\hline
     Order cell & The cell in $\vm{T}$ which is used for forming commands\\\hline
     Grade keyword & An invariant keyword used to increase the politeness grade of a command\\\hline
-    Subject suppliers (SS - $\circledS$) & Case $3$ prepositions that can be used to introduce a performer in a process passive\\\hline
+    Subject suppliers (SS - $\circledS$) & Case $3$ (in terms of meaning) prepositions  used to introduce the performer/medium in a  passive\\\hline
     Opener & The introductory phrase that declares the sentence mode `speech'\\\hline
     Direct/Indirect argument & The argument unit to the opener for the direct/indirect speech variants\\\hline
     Indirect arg. conjunction (IAC) & The conjunction used to link the indirect argument and opener in  indirect speech\\\hline
@@ -649,13 +647,13 @@ Both of these conjunction types cause significantly different effects on sentenc
 \end{equation*}
 \itt{the precedence order of addition/subtraction, and that of division/multiplication is the same, but the division/multiplication operations must be evaluated before the others (BODMAS). Hence, attempting to create a `parse tree', where the lower levels of the tree are evaluated first will throw the division/multiplication below addition/subtraction. Until lower levels of the tree are evaluated, higher levels cannot be operated upon. However, within one level, the order of operations does not matter: additional conjunctions remain at one level of the parse tree, whereas relational conjunctions create multiple layers.}
 
-A subcategory of additional conjunctions are the `coupled' conjunctions, which are split into two parts. The idea behind these is to emphasize a relative state. The first part introduces the state relation and first argument, whereas the second part introduces the last argument. Depending on the meaning, some of these are restricted to exactly two arguments:
+A subcategory of additional conjunctions are the `coupled' conjunctions, which are split into two parts. The idea behind these is to denote context equivalence between distinct units. The first part introduces the context and first arguments, whereas the second part introduces the last argument. Depending on the meaning, some of these are restricted to exactly two arguments:
 \begin{example}
     \begin{tabular}{c}
         He (neither) [helped], [killed] (nor) [troubled] us\\\hline She ate (both) [the dog] (as well as) [the house]
     \end{tabular}
 \end{example}
-The second part can normally be used alone as an independent conjunction, but the first part can never be used alone without the second. In terms of word placement, both the parts are placed exactly before the units they join.
+The second part can sometimes be used  as an independent conjunction, but the first part can never be used  without the second. In terms of word placement,  the first part is placed exactly before the first and the second exactly before the last unit argument that the couple joins.
 
 Most languages use contractions for the conjunctions `that, in order to/so that', since they occur frequently. These contractions are normally only possible when the case $1$ noun for both the main sentence and subclause are the same. This allows the subclause to eliminate the conjunction and case $1$ noun, and  a contraction marker is added to signify this process. The resulting subclause preserves its original aspect, but takes its time from the main clause. Hence, the verb chains in such contractions correspond to one of the cells of $\vm{T}(:,4)$:
 \begin{example}
@@ -672,11 +670,11 @@ $\biguplus$ There are two types of questions according to the type of answers th
     \item Yes/No
     \item Elaborations
 \end{enumerate}
-\textit{Yes/No} questions normally have a changed verb placement. In some languages, this is encoded in the verb rather than its placement (Japanese), while rougher variants like \textsanskrit{हिंदी} (Hindi) also allow interrogation using only a changed tone of speech. The booleans `Yes/No' never change form.
+\textit{Yes/No} questions normally have a changed CV placement. In some languages,  encoding is in the CV rather than its placement (Japanese), while rougher variants like \textsanskrit{हिंदी} (Hindi) also allow interrogation using only a changed tone of speech. The booleans `Yes/No' \ut{never} change form.
 
-\textit{Elaborations} expect an explanation as an answer, and  are always built using  special interrogative words (like the W-words in English). These words always start the question, and contain information about the type of expected answer. Ex: `what' - something; `how' - the method; `when' - the time\ldots
+\textit{Elaborations} expect an explanation as an answer, and  are always built using  special interrogative words (like the W-words in English). These words normally start the question, and contain information about the type of expected answer. Ex: `what' - something; `how' - the method; `when' - the time\ldots
 
-All questions  normally end with the \itt{InQ} to denote interrogation, and  can never contain conjunctions.
+All questions  normally end with the symbol \itt{InQ} to denote interrogation.
 \subsection{Describer subclause}
 $\biguplus$ These are analogous to adjectives, but contain a lot more information. The sentence does not suffer a loss of validity if this clause is eliminated:
 \begin{example}
@@ -695,7 +693,7 @@ The very first word that marks the beginning of any describer subclause is the h
 \end{example}
 This property is more observable for rougher perspectives where $\vm{Q}$ is larger. Due to the special nature of case $6$, its hook words are dependent: they always need an associated noun argument, as seen in the second example.
 
-Such subclauses can be made as descriptive as desired, and although used mainly for nouns, it is also possible to make them for  personal pronouns ($\vm{P}[a,In,:]$) as well. Since $\vm{Q}$ automatically assumes $3_p$, the pronoun must be mentioned again in some perspectives to give the proper context. English is not one of them:
+Such subclauses can be made as descriptive as desired, and although used mainly for nouns, it is also possible to make them for  personal pronouns ($\vm{P}[a,In,:]$) as well. If $\vm{Q}$ automatically assumes $3_p$ as in some perspectives, the pronoun must be mentioned again to correct the person. English does not need this correction:
 \begin{example}
     \begin{tabular}{c}
         I, who have created the universe, am bored\\\hline
@@ -704,7 +702,7 @@ Such subclauses can be made as descriptive as desired, and although used mainly 
 \end{example}
 Unless dealing with the psychos in Philosophy, you will never need this construction.
 
-The most commonly occurring subclauses are often contracted using  adjectival verbs (Verbs made into adjectives), assuming that specific contraction conditions are met. Such adjectives always treat the noun they describe as the subject of the verb they were formed from, were the subclause to be expanded. Using such a contraction, the subclause may be embedded into the noun unit, which is otherwise not possible. There are two possibilities:
+The most commonly occurring subclauses are often contracted using  adjectival verbs (Verbs made into adjectives), assuming that specific contraction conditions are met. Such adjectives always treat the noun they describe as the subject (case $1$) of the verb they were formed from, were the subclause to be expanded. Using such a contraction, the subclause may be embedded into the noun unit, which is otherwise not possible. There are two possibilities, each of which require the subclause to take on a certain combination of voice and aspect:
 \begin{enumerate}
     \item P1 based: Active voice, with aspect `Ongoing' - $\vm{T}(2,:)$
     \item P2 based: Passive voice (State passive), with aspect `Ongoing' - $\vm{T}(1,:)$
@@ -718,7 +716,7 @@ English is a bad language to illustrate this, but I will try regardless. For P1 
         The burning castle will have collapsed & The castle, which will be burning, will have collapsed
     \end{tabular}
 \end{example}
-Here, the fact that the castle continues to burn is something that occurs at the instance to which the sentence refers, and the castle is the subject (case $1$) of the describer subclause. Compare the sentences to their expanded versions to see the influence of time. Here, the aspect of the main sentence is irrelevant, whereas its time  is carried over into the subclause. Depending on the type of contraction, the aspect of the subclause is always fixed. For P2 based:
+Here, the fact that the castle continues to burn is something that occurs at the instance to which the sentence refers, and the castle is the subject (case $1$) of the describer subclause. Compare the sentences to their expanded versions to see the influence of time. The aspect of the main sentence is independent of the subclause, whereas its time  is carried over into the subclause.  For P2 based:
 \begin{example}
     \begin{tabular}{m{6cm}|m{8cm}}
         \bt{Contracted} & \bt{Expanded}\\\hline
@@ -737,58 +735,69 @@ Again, the aspect of the main sentence is variable:  only its time is carried in
 \end{example}
 This method is an extension of the other two, with the embedded clause behaving  as a single unit. Any necessary form variation is applied solely on the P1/P2 adjective; with  P1, P2 being codes for English present and past participles respectively. The rest of the subclause remains untouched.
 
-Lastly, describer subclauses can be nested indefinitely:
+Describer subclauses can be nested indefinitely:
 \begin{example}
     The man, (whose wife, [who is often attacked by assassins, \{who have no sense of honour, \ut{which is a valuable commodity}\}], works at the factory, [which is jointly owned by them]), is dead
 \end{example}
 \textit{A small note} for those stumped due to my previous examples: These were created as a result of the solution of English. It is enough to understand the basic concepts, even if the actual structure eludes you. For the curious, use a solver with a different source language that solves for English, so as to understand what is truly going on. After all, this text is made for real polyglots, and will be more rewarding the broader your perspectives reach.
 
-Describer subclauses can also be made for indefinite pronouns ($\vm{P}[b,In]$) that reference unknown nouns. For this, interrogative words are necessary:
+Lastly, describer subclauses can also be made for indefinite pronouns ($\vm{P}[b,In]$) that reference unknown nouns. For this, interrogative words are necessary as hooks:
 \begin{example}
     \begin{tabular}{c}
         Something (which could not be named) starting killing us\\\hline We heard someone (who remained unseen)
     \end{tabular}
 \end{example}
-Since English does not differentiate between something specific and indefinite in terms of the hook word, these examples end up being pointless for illustration. Were a perspective like German to be considered, the difference would become crystal clear.  Indefinite descriptions cannot be contracted. All the associated rules are otherwise the same.
+Since English does not differentiate between something specific and indefinite in terms of the hook word, these examples end up being pointless for illustration.   Indefinite descriptions cannot be contracted. All the associated rules are otherwise the same.
 \subsubsection{Noun duplication}
 This has nothing to do with describer subclauses, but uses the same \{\textit{CoM} content \textit{CoM}\} style that they use. In this case, rather than separating similar ideas, the \textit{CoM} separates equivalent descriptions of the same entity:
 \begin{example}
     [The man], [the myth], [the legend] named \textsanskrit{चाणक्य} (Chanakya)
 \end{example}
-Naturally, only one of these is strictly necessary, and all of them must use the exact same cell of $\vm{C}$, since they are equivalent. All such duplications form a single combined unit. If a personal pronoun ($\vm{P}[a,In,:](1,:,0\leftrightarrow\mathbb{H})$) is used as the first unit, with only two total internal units, the \textit{CoM} is not used between them:
+Naturally, only one of these is strictly necessary, and all of them must use the exact same cell of $\vm{C}$, since they are equivalent. All such duplications form a single combined unit. If a personal pronoun ($\vm{P}[a,In,:](1,:,0\leftrightarrow\mathbb{H})$) is to be duplicated, it must be used as the first unit:
 \begin{example}
-    \begin{tabular}{c|c|c}
-    [We] [the people of India]\ldots & [I] [a monster of old]\ldots & [You] [fanatics]\ldots
+    \begin{tabular}{c|c}
+    [We], [the people of India]\ldots & [You], [the monsters of old]\ldots
+    \end{tabular}
+\end{example}
+Keep in mind that this arrangement would mean something entirely different without the separating \itt{CoM}. In such a case, the personal pronoun behaves like a possessive pronoun ($\vm{P}[a,De,:\{:,0\leftrightarrow\mathbb{H}\}](1,:)$), and exactly two total internal units are allowed:
+\begin{example}
+    \begin{tabular}{c|c}
+    [We] [Indians]\ldots & [You] [old monster]\ldots
     \end{tabular}
 \end{example}
 \subsection{A closer look at units}
-Before continuing, something about units must be clarified. Recall that units are the building blocks for a sentence, which are ordered in various ways to potentially change its modes. The thing is, sentences themselves can also act as units for a sentence. Such subsentences are normally separated from the main sentence exactly like describer subclauses, with a \{\textit{CoM} content \textit{CoM}\} syntax. 
+The most basic  sentence (irrespective of mode) always has a case $1$ noun unit and verb chain. Other cases may be added as per requirement, but are not necessary. A noun unit with case $\neq1$ can be introduced in any sentence in exactly two ways:
+\begin{enumerate}
+    \item The VC requires it to be explicitly present
+    \item Using a preposition
+\end{enumerate}
+If the existence of a particular case unit is explicitly demanded, \ut{no prepositions} may occur with it. On the other hand, using prepositions allows unlimited addition, since such units are no longer counted as core sentence components. Note that this is a structural consideration: some preposition units can be necessary for some sentences to be meaningful. Since case $2$ units are extremely common, they are mostly added using the first method. Case $6$ units are inherently dependent on other units, and cannot occur alone, which is why they are considered as part of the unit they are connected to.
 
-The most basic  sentence (irrespective of mode) has a case $1$ unit, verb chain and potentially a case $2$ unit. Other cases may be added as per requirement, but are not necessary. While the verb chain clearly cannot be a sentence, the case $1, 2$ units can:
+Recall that units are the building blocks for any sentence,  ordered in various ways to potentially change its modes. The thing is, sentences themselves can also act as units for a sentence. Such subsentences are normally separated from the main sentence exactly like describer subclauses, with a \{\textit{CoM} content \textit{CoM}\} syntax. Some perspectives use special orderings  mimicing describer subclauses for subsentences, but English is not among them:
 \begin{example}
     \begin{tabular}{c}
         (I) know, [what you have done]\\\hline
         Can (you or anyone related to you) tell \{me\}, [when you will return]?\\\hline
         (The thing) is, [sentences can also act as units for a sentence]\\\hline
-        (Whoever can kill me) is allowed [\sout{that he} to cut the bread \{with my sword\}]\\\hline
+        (Whoever can kill me) is allowed [\sout{that he} \ut{to} cut the bread \{with my sword\}]\\\hline
         (He) is [as high as a kite]
     \end{tabular}
 \end{example}
-where [$2$], ($1$) are the cases. Other cases are marked by \{$N$\}. Some perspectives use special orderings for subsentences that mimic describer subclauses, but English is not among them. This idea is incredibly important to understand, since complex sentences often use such subsentences and appear more complicated than they actually are. The order of parsing is thereby clear:
+where [$2$], ($1$) are the cases with \{other cases\}.  This idea is incredibly important to understand, since complex sentences often use such subsentences and appear more complicated than they actually are. The order of parsing is thereby clear:
 \begin{syntax}
     \begin{enumerate}
         \item Parse the case, verb, adverb units and their ordering. Verb and adverb units do not support recursion
-        \item Parse each case unit separately. If the current unit is a noun unit, unit parsing is complete. Otherwise, return to step 1
-        \item Move to the next unit and start from step 2
+        \item Parse the current case unit. If the current unit is a noun unit, unit parsing for it is complete. Otherwise, create a sublayer and return to step 1
+        \item Move to the next case unit in the current layer and start from step 2. If there are no more case units in the layer, exit and start step 2 from the previous layer. If there is no previous layer, sentence parsing is complete
     \end{enumerate}
 \end{syntax}
-Once the parsing is complete, a multilayered parse tree will appear that uniquely defines the considered sentence. This is exactly what a `parser' does after the Lexer has finished tokenization of any string. If anything is incorrect, the context-free grammar will declare the resultant tree invalid, which for humans makes the sentence `sound strange and unnatural', but we still understand it, since the brain does not shutdown due to minor errors. Interestingly, there are no sentence mode combination restrictions when doing this.
+Once the parsing is complete, a multilayered parse tree will appear that uniquely defines the considered sentence. This is exactly what a `parser' does after the Lexer has finished tokenization of any string. If anything is incorrect, the context-free grammar will not be able to complete step 1 and  declare the resultant tree invalid, which for humans makes the sentence `sound strange and unnatural', but we still understand it, since the brain does not shutdown due to minor errors. Interestingly, there are no sentence mode combination restrictions when performing parsing.
 
 At this point, my original claim about languages being logical is self-sustaining. Naturally, I cannot claim that the brain makes parse trees internally each time someone listens to a sentence, and perhaps the key to real mastery relies on leaving the calculations behind. Yet, this method should prove invaluable to decipher and troubleshoot sentences that otherwise seem too complicated to think about. If someone has difficulties understanding this explanation, I strongly encourage watching the first five hours of \href{https://www.youtube.com/watch?v=awsH0iq0O1A}{Compiler architecture} by Milen Patel.
 \subsection{Order/Request}
 $\biguplus$ Separate verb command forms for orders/requests.
 
-Orders are always given in the present, and  exclusively to $2^{nd}$ person observers. This means that there is exactly one cell in \autoref{tab:enverbT1}: $\vm{T}(1,2)$, and only its second person including the entire third dimension which is responsible for this form. This cell will be termed as the `order cell'.
+Orders are always given in the present, and  exclusively to $2_p$  observers. This means that there is exactly one cell in \autoref{tab:enverbT1}: $\vm{T}(1,2)$, and only its second person including the entire third dimension which is responsible for this form. This cell will be termed as the `order cell'.
 
 Interestingly, orders allow more politeness grades than the perspective normally provides. Using  grade keywords like `please/kindly' (normally as the first or last unit), or  hypothesis based orders, one may  increase the politeness grade by $\approx0.5$ units, which allows the maximum politeness to be $\approx\mathbb{H}+1$ rather than the usual $\mathbb{H}$. There are technically some other methods to further increase the grade, but those are only needed by those who want to grovel before others like Saturn (\textsanskrit{शनि}), which is behaviour I do not condone. The more the politeness grade, the more the order transitions into a request:
 \begin{example}
@@ -800,17 +809,17 @@ Interestingly, orders allow more politeness grades than the perspective normally
         Could you get the bicycle? & $0.5$\\\hline
         Could you please get the bicycle? & $\approx0.8$\\\hline
     \end{tabular}
-   \\ \bt{Note:} For English,  since politeness does not exist, $0=\mathbb{H}$. Compounding grade keywords or hypotheticals cannot cross the next integer, hence a grade of $1$ is impossible in English.
+   \\ \bt{Note:} For English,  since politeness does not exist, $0=\mathbb{H}$. Compounding grade keywords with the hypothetical cannot cross the next integer, hence a grade of $1$ is impossible in English.
 \end{example}
 Hypothesis based orders are technically interrogations, and always use  \textit{InQ} (?) at the end. The exception to this rule are  `have' based requests: 
 \begin{example}
 I would like to have a tomato / We would like to have a tomato
 \end{example}
-These are  active voice hypothetical sentences $\in\vm{S}[\vm{T}(1,2)](1_p,1\leftrightarrow\mathbb{M})$.
+Such requests are  active voice hypothetical sentences $\in\vm{S}[\vm{T}(1,2)](1_p,1\leftrightarrow\mathbb{M})$.
 
 In spoken language,  the tone of voice also increases or decreases the politeness grade. \textcolor{red}{Mars (\textsanskrit{मंगळ})} based direct and loud statements reduce the grade, while \textcolor{blue}{Moon (\textsanskrit{चन्द्र})} based soft and gentle statements increase it. Hence, the minimum politeness grade of any spoken statement is not $0$, but negative.
 
-Independent first person group orders like `Let us go!' are special, yet use one of the classic order forms. Self directed orders like `Go, me!' are treated as part of the second person, as  reflexive commands. Unless used by narcissists, their politeness grade is always $0$.
+First person group orders like `Let us go!' are special, yet use one of the classic order forms. Self directed orders like `Go, me!' are treated as part of the second person, as  reflexive commands. Unless used by narcissists, their politeness grade is always $0$.
 
 Depending on the politeness grade and formation, a command ends with either \textit{EoS}, \textit{InQ}, or \textit{ExC}.
 \subsection{Hypothesis}
@@ -823,20 +832,20 @@ $\biguplus$ Refers to the idea of considering something that is expressed to not
 \end{example}
 In the first example, the cause consequence chain are expressed to be false, yet considered as if they were true. This is solely from the speaker's perspective: the truth is supposed to be that he/she still has a soul to sacrifice, but no comment can be made about whether the speaker really has one. In the second example, she never actually drank his blood, nor can you comment upon whether what the speaker said would really happen if she did. The speaker merely says that if she had, the outcome would be as the speaker expressed. This sentence nature will become clearer with practice, and is one of my  main arguments for why one should not learn a language using the same language.
 
-This optional argument often messes with the arrangement of $\vm{T}$, so the corresponding matrix will be labelled $\vm{T}_K$.
+This optional mode often messes with the arrangement of $\vm{T}$, so the corresponding matrix will be labelled $\vm{T}_K$.
 \subsection{Active/Passive Voice}
 $\biguplus$ The active voice is a statement, where there is a clear-cut subject who performs the action. The passive voice  is used when the performer of the action is unknown or unimportant, and makes the subject the receiver of the action. The focus is on what happened, rather than who did it: 
 \begin{example}
-    \begin{tabular}{c|m{5cm}|m{5cm}}
+    \begin{tabular}{c|m{6cm}|m{7cm}}
         \bt{Active} & He ate the monster & I have killed the protagonist\\\hline
         \bt{Passive} & The monster was eaten by him & The protagonist has been killed
     \end{tabular}
 \end{example}
-Sometimes, the passive voice is also used to emphasize the action itself, in which case its performer/medium can be additionally introduced using case $3$ prepositions:
+The  performer/medium can be additionally introduced in passives using case $3$ (meaning wise) prepositions:
 \begin{setdef}
-    \begin{tabular}{|c|c|c|}
-        \hline \textit{Actual actor} & by & $\circledS(1)$ \\\hline
-        \textit{Medium} & with & $\circledS(2)$\\\hline
+    \begin{tabular}{c|c|c}
+        \textit{Actual actor} & by & $\circledS(1)$ \\\hline
+        \textit{Medium} & with & $\circledS(2)$
     \end{tabular}
 \end{setdef}
 These prepositions will be termed subject suppliers (SS) with the matrix code $\circledS$.
@@ -853,18 +862,20 @@ The state passive is represented by $\vm{T}(1,:)$ and the process passive by $\v
 
 Since the subject of the passive voice is not an actual performer of any action, and merely receives its effects, reflexive usage ($\vm{P}[r,De,:]$) with passives is invalid.
 \subsection{Direct/Reported Speech}
-$\biguplus$ Speech comes into play only when the words of another (a spoken statement) are recounted, and is invalid if this condition is not met. Hence, each sentence must have a voice, but may or may not have a speech.
+$\biguplus$ Speech comes into play only when the words of another (a spoken/written statement) are recounted, and is invalid if this condition is not met. Hence, each sentence must have a voice, but may or may not have a speech.
 
-Direct speech recounts a  statement word for word. Double  or single quotes are used to mark such statements. There is no great difference between both \textit{QoT} types, and double  quotes are usually the default. Sometimes,  \textit{QoT} defaults are switched depending on perspective. Reported (indirect) speech reports what someone  said, and may not be word for word, but gets the message across. Each speech starts with a tone-setting opener phrase like `He said, She has exclaimed, He is hollering' and continues with either the direct or indirect variant. One may think of the actual message as the argument to these opener units. The  opener unit is universally placed first, but  some perspectives may allow unit shifting under specific conditions.
+Direct speech recounts a  statement word for word. Double  or single quotes are used to mark such statements. There is no great difference between both \textit{QoT} types, and double  quotes are usually the default. Sometimes,  \textit{QoT} defaults are switched depending on perspective. Reported (indirect) speech reports what someone  said, and may not be word for word, but gets the message across. 
+
+Each speech starts with a tone-setting opener phrase like `He said, She has exclaimed, He is hollering', and continues with the statement in either of the two variants. One may think of the statement as the argument to these opener units. The  opener unit is universally placed first, but  some perspectives may allow unit shifting under specific conditions. Due to their being self-explanatory and numerous, no examples of openers will be listed.
 
 The VC used for openers normally refers to the past with the `Completed' aspect or similar, which only happens because reporting is normally done for something that has already happened, and is not a grammatical restriction. The cell of $\vm{T}$ that  the opener uses determines the aspect-time state, which acts as the reference for the cell $\vm{T}_R$ used by the argument. In other words, $\vm{T}$ denotes the state relative to the moment of expression, while $\vm{T}_R$ denotes the state relative to $\vm{T}$. As a result, the `time' denoted by $\vm{T}_R$ can often be misleading.
 
-In general, ($\vm{T}, \vm{T}_R$) can be independently chosen, but some combinations are a lot more common. In a perfect world, the aspect-time matrices $\vm{T}=\vm{T}_R$, but some perspectives shape $\vm{T}_R$  differently, which points more towards a lack of foresight than some hidden genius. Due to their being self-explanatory and numerous, no examples of openers will be listed.
+In general, ($\vm{T}, \vm{T}_R$) can be independently chosen, but some combinations are a lot more common. In a perfect world, the aspect-time matrices $\vm{T}=\vm{T}_R$, but some perspectives shape $\vm{T}_R$  differently, which points more towards a lack of foresight than some hidden genius. 
 
 Direct variants pass the entire quote wrapped in  \textit{QoT} as the direct argument, with the argument and opener always separated  by the \textit{CoM}. If the argument follows the opener,  \textit{CdA} may also be used instead. If quotes are nested, the internal quotation changes to the complementary \textit{QoT} variant:
 \begin{example}
     \begin{tabular}{c}
-    I said, \enquote{He said, \enquote{The time is near.}}\\\hline She asked: \enquote{Will you be hungry?}\\\hline I will have questioned, \enquote{Who were you?}
+    I said, \enquote{He said, \enquote{The time is near.}}\\\hline She has asked: \enquote{Will you be hungry?}\\\hline I will have questioned, \enquote{Who were you?}
     \\\hline He said, \enquote{Kill him!}
     \end{tabular}
 \end{example}
@@ -872,13 +883,13 @@ If the speaker is obvious, the opener may also be omitted.
 
 If any sentence ends with a direct speech quotation, the punctuation used in the quote also ends the entire sentence. This means that there cannot be additional punctuation after a quote:
 \begin{example}
-    I spoke \sout{\textit{CdA}} \enquote{Brave warrior \sout{\textit{CoM}} who are you \sout{\textit{InQ}}}\textit{EoS} - \textit{EoS} not allowed!
+    I spoke \textit{CdA} \enquote{Brave warrior \textit{CoM} who are you \textit{InQ}}\sout{\textit{EoS}} - \textit{EoS} not allowed!
 \end{example}
 
 Indirect variants transform the direct  argument to make the indirect argument. An indirect argument:
 \begin{itemize}
-    \item does not permit any punctuation  aside from  \textit{EoS} and \textit{CoM}
-    \item often uses a conjunction  to introduce itself 
+    \item does not permit any enclosing \itt{QoT} punctuation, and only allows \itt{EoS} at its end
+    \item often uses a conjunction  to introduce itself
     \item is framed with respect to the one reporting. Sometimes, the opener and argument must be significantly changed
 \end{itemize}
 Depending on the sentence mode (excluding its voice) used in the direct argument, different conjunctions are used for introducing its indirect form. These conjunctions will be termed indirect argument conjunctions (IAC):
@@ -895,16 +906,16 @@ Any other modes are not relevant. `Describer subclauses' cannot stand alone, and
 
 Based on the aforementioned properties,  the sequence of operations to create an indirect argument from a direct one is: 
 \begin{enumerate}
-\item Eliminate unnecessary punctuation
+\item Eliminate enclosing \itt{QoT} punctuation
 \item Choose the appropriate IAC
-\item Reframe according to the reporter
-\item Apply the sentence mode `Speech' on the CV
+\item Reframe according to the reporter. Only an \itt{EoS} can end this reframed version
+\item Apply the sentence mode `Speech' ($\vm{T}_R$) on the CV
 \end{enumerate}
 Since  direct speech does not allow changing the original statement, the sentence mode `Speech' mentioned above automatically implies  indirect speech:
 \begin{example}
     \begin{tabular}{c}
-        I said that \{he said that the time was near\}.\\\hline  She  asked if she would be  hungry. \\\hline He will have questioned who she was.\\\hline
-        He ordered [that he kill him] / [him to  kill him].
+        I said that [he said that \{the time was near.\}]\\\hline  She has asked if [she would be  hungry.] \\\hline He will have questioned [who she was.]\\\hline
+        He ordered [that he kill him.] / [him to  kill him.]
     \end{tabular}
 \end{example}
 Using reported speech creates  distance between the reporter and subject matter, and is often used to display non-involvement in whatever is being reported.
@@ -926,7 +937,7 @@ The conjunction `as' can also be used to this effect, but requires the VC. All o
         [As] the oracle foretold, he will arrive & The oracle foretold [that] he would arrive
     \end{tabular}
 \end{example}
-Such replacements are useful for supplementing the source of information with the actual statements supplied and simplify chronological processing, since the indirect argument now uses expression based timing: $\vm{T}$ instead of  $\vm{T}_R$.
+Such replacements are useful for supplementing  the actual statements  with their source of information and simplify chronological processing, since the indirect argument now uses expression based timing: $\vm{T}$ instead of  $\vm{T}_R$.
 \subsection{Blessings}
 $\biguplus$ A statement that we wish would happen to someone else is  technically a hypothetical, but contains an  intent stronger than  mere intellectual play, and simultaneously weaker than a direct order. This sentence mode is used when the speaker has no control over the events addressed, yet wants them to happen in a certain manner. Since occurrences are rare,  most perspectives do not take it that seriously, which is why it usually doesn't get its own unique CV forms:
 \begin{example}
@@ -938,18 +949,18 @@ Perpectives like \textsanskrit{संस्कृतम्} treat this mode with
 \subsection{Negativity}
 Who would we be without the ability to be negative? Any negation must be associated with  either a noun unit, indefinite pronoun ($\vm{P}[b,In]$), adverb or  VC.  Particular negative words ($\vm{N}$), prefixes, suffixes or unique word forms perform this function. Elements of $\vm{N}$ never change form.
 
-Any $W\in\vm{N}$ inverting verbs/entire sentences ($\vm{N}(2)$) mimics adverbs while the one inverting nouns ($\vm{N}(1)$) behaves like adjectives/articles. Indefinite pronouns get their own unique evil counterparts, and adverbs use either $\vm{N}(2)$ or unique forms:
+Any $W\in\vm{N}$ inverting verb chains/entire sentences ($\vm{N}(2)$) mimics adverbs while the one inverting nouns ($\vm{N}(1)$) behaves like adjectives/articles. Indefinite pronouns get their own unique evil counterparts, and adverbs use either $\vm{N}(2)$ or unique forms:
 \begin{example}
 \begin{tabular}{c|m{9cm}}
     \bt{Noun} & I have [\{no\} time] \\\hline
-    \bt{Verb} & I [do \{not\} need] money\\\hline
+    \bt{Verb chain} & I [do \{not\} need] money\\\hline
     \bt{Pronoun: $[b,In]$} & [Nothing / Something] can be done \\\hline
     \bt{Adverb} & I have [never / always] killed before / This car is [\{not\} fast / slow]
 \end{tabular}
 \end{example}
-Since $\vm{P}[b,In]$ come up in the subsection on pronouns, their evil counterparts will  be treated here only as an afterthought. Adverb based evil is word and meaning dependent: Either $\vm{N}(2)$  or typical adverb rules are to be followed, so a description thereof will  be omitted to avoid redundancy.
+Since $\vm{P}[b,In]$ come up in the subsection on pronouns, their evil counterparts will  be treated here only as an afterthought. Adverb based evil is word and context dependent: Either $\vm{N}(2)$  or an evil counterpart is to be employed, so a description thereof will  be omitted to avoid redundancy.
 
-The usage of quantity/scale related $\vm{P}[b,De/In]$  creates a fixed set of objects. Since life does not always run in extremes, one may sometimes desire a partial rather than  full inversion of such a set. The usual suspects for this are `many, much, all, every'; which  can be subject to incomplete inversion using $\vm{N}(2)$:
+The usage of quantity/scale related $\vm{P}[b,De/In]$  creates a fixed set of objects. Since life does not always run in extremes, one may sometimes desire a partial rather than  full inversion of such a set. The usual suspects for this are `many, much, all, every\ldots', which  can all be subject to incomplete inversion using $\vm{N}(2)$:
 \begin{example}
     \begin{tabular}{c}
         [Not all] fruits cause death\\\hline [Not many] people remember me\\\hline [Not all] become one
@@ -962,11 +973,11 @@ Not really groundbreaking, but one must know how to represent  time. There are a
 
 In contrast, 12hr time ($\mathfrak{R}12$) is used for informal situations, and divides the day into two 12hr halves, with time stamps for both halves mirroring each other. The context decides which half is currently being considered in a statement, and can potentially be misunderstood. 12hr time also allows approximate expressions using uncertainty markers, and has special names for  quarters of an hour, making its expression  inherently more flexible yet less accurate.
 
-To declare  time, one  uses the time preposition defined for the perspective: `at' for English. Thereafter follows either $\mathfrak{R}12/24$. Pure numbers (refer to \autoref{sec:ennoun}) are used in any time expression wherever needed:
+To declare  time, one  uses the time preposition defined for the perspective: `at' for English. Thereafter follows either $\mathfrak{R}12/24$ as its noun unit. Pure numbers (refer to \autoref{sec:ennoun}) are used in any time expression wherever needed:
 \begin{example}
     \begin{tabular}{m{6.5cm}|m{7cm}}
         I died at half past eight & He stabbed me at quarter to eight\\\hline
-        The chicken mutated at around quarter past ten & The military will arrive at quarter to eleven\\\hline
+        %The chicken mutated at around quarter past ten & The military will arrive at quarter to eleven\\\hline
         The military arrived at 1042hrs & The apocalypse was scheduled at 0000hrs
     \end{tabular}
 \end{example}
@@ -978,15 +989,15 @@ Kindly note that these methods are not comprehensive but sufficient, and do not 
     \textcolor{red}{Half past two} lies some minutes in the past\\\hline The shipment is scheduled to arrive at a time, which is exactly the same as the time it would be, if the minute and hour hands of the present time were to be switched
     \end{tabular}
 \end{example}
-All time expressions are  considered as  independent noun units with the  time preposition permanently in use, \textcolor{red}{except} for  cases where the time unit is in case $1$. Calendar dates form similar units with their own date preposition.  
+All time expressions are  considered as  independent noun units with the  time preposition permanently in use, \textcolor{red}{except} for  cases where the time unit is in case $1$. Calendar dates form similar units with their own date preposition: `on' for English.  
 
-The standard calendar syntax popularly used today is the Gregorian calendar  (DD/MM/YYYY), and will be primarily focused upon. The  scientific \textsanskrit{पञ्चांग} (Panchang) based calendar, which is based purely upon astronomy will be briefly mentioned if Indian perspectives are considered, at least if I am the one preparing the solver.
+The standard calendar syntax popularly used today is the Gregorian calendar  (DD/MM/YYYY), and will be primarily focused upon. The  scientific \textsanskrit{पञ्चांग} (Panchang) based calendar, which is based purely upon astronomy will be briefly mentioned if Indian perspectives are considered, at least if I (\textsanskrit{ओजस अमित सेवेकर}) am the one preparing the solver.
 
-\textcolor{purple}{\bt{Note}}: The \textsanskrit{पञ्चांग} is an intricate and meticulous astronomical system that uses the movement of the sun (through zodiac signs) and moon (through \textsanskrit{नक्षत्र} [Nakshatra]) to define how long `1 year, month, day\ldots'  is and with respect to what. Due to this, the exact duration of these units is not fixed, and dependent upon  actual  planetary movement. This is the reason why Hindu festivals apparently keep moving through the Gregorian calendar per year. 
+\textcolor{purple}{\bt{Note}}: The \textsanskrit{पञ्चांग} is an intricate and meticulous astronomical system, which uses the movement of the sun (through zodiac signs) and moon (through \textsanskrit{नक्षत्र} [Nakshatra / moon signs]) to define how long `1 year, month, day\ldots'  is. Due to this, the exact duration of these units is not fixed, and dependent upon  actual  planetary movement, and upon this movement depend Hindu festivals, which is why these festivals apparently keep moving through the Gregorian calendar per year, despite having fixed astronomical definitions.
 
 Since it is impossible to explain every detail of such a system without getting sidetracked, `a brief mention' really does mean only a brief mention. The most I can do is define some important terms: The interested should expend effort to find out what they mean on their own.
 \section{Specific constructions} \label{sec:enspco}
-Some unique expressions and properties used by the target language. Knowing these will help you naturally understand native speakers. Due to the sheer potential size of such a database, it will never be comprehensive, and aims only to give a certain intuition for some perspective specific things. Despite this, there exist some peculiarities that remain common across perspectives, and will always appear in this section.
+Some unique expressions and properties pertaining to the target language. Knowing these will help you naturally understand native speakers. Due to the sheer potential size of such a database, it will never be comprehensive, and aims only to give a certain intuition for some perspective specific things. Despite this, there exist some peculiarities that remain common across perspectives, and will always appear in this section.
 \subsection{Mirorring*}
 Mirorring noun units with equivalent descriptions has already been mentioned once:
 \begin{example}
